@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Featured work"><title>Featured work</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f0abfc"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.9"/><stop offset="1" stop-color="#f0abfc" stop-opacity="0"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset="0.5" stop-color="#e2e8f0" stop-opacity="0.9"/><stop offset="1" stop-color="#f0abfc" stop-opacity="0"/></linearGradient>
+<style>.h { font: 700 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }</style></defs>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.5s" begin="-0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/><polygon points="22,9.0 34.124,16 22,23.0 9.876,16" fill="#a78bfa"/><polygon points="9.876,16 22,23.0 22,37.0 9.876,30" fill="#f0abfc"/><polygon points="34.124,16 22,23.0 22,37.0 34.124,30" fill="#f0abfcaa"/></g>
+<text x="52" y="40" class="h" fill="url(#g)">Featured work</text>
+<rect x="291" y="29" width="909" height="2" fill="url(#ln)"/>
+<rect x="291" y="28" width="140" height="4" rx="2" fill="url(#sw)"><animate attributeName="x" values="291;1200" dur="3.5s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;1;0" keyTimes="0;0.7;1" dur="3.5s" repeatCount="indefinite"/></rect></svg>
