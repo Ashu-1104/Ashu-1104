@@ -136,7 +136,7 @@ def banner(t):
 
 # ---------------- section headers ----------------
 HEADERS = {"about": ("About me", "green"), "experience": ("Experience", "blue"), "work": ("Featured work", "violet"),
-           "stack": ("Tech stack", "amber"), "stats": ("At a glance", "green"), "contrib": ("Contributions in 3D", "blue")}
+           "stack": ("Tech stack", "amber"), "stats": ("At a glance", "green")}
 
 
 def header(t, theme, title, a):

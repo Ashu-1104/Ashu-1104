@@ -50,7 +50,3 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/terminal.svg" /><img src="assets/light/terminal.svg" width="49%" alt="Terminal: whoami - Ashutosh Tiwari, Full-Stack Developer" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg" /><img src="assets/light/stats.svg" width="49%" alt="GitHub stats and top languages" /></picture>
 </p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/h-contrib.svg" /><img src="assets/light/h-contrib.svg" width="100%" alt="Contributions in 3D" /></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" /><img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution graph" /></picture>
