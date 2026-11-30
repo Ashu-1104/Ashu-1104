@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://v0-ashutoshtiwari.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" /></a>
   <a href="https://v0-ashutoshtiwari.vercel.app/Ashutosh_Tiwari_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0b1220?style=for-the-badge&logo=readdotcv&logoColor=22d3ee" alt="Resume" /></a>
-  <a href="https://linkedin.com/in/ashutosh-tiwari-397206237"><img src="https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/ashutosh-tiwari11"><img src="https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" /></a>
   <a href="mailto:ashutoshtiwari110504@gmail.com"><img src="https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email" /></a>
 </p>
 
