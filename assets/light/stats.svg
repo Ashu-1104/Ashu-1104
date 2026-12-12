@@ -20,5 +20,5 @@
 <rect x="310" y="260" width="0" height="10" rx="5" fill="#e34c26"><animate attributeName="width" values="0;4.3" begin="0.75s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect><text x="310" y="300" class="lang">CSS</text><text x="572" y="300" text-anchor="end" class="pct">1.5%</text>
 <rect x="310" y="310" width="262" height="10" rx="5" fill="#e2e8f0"/>
 <rect x="310" y="310" width="0" height="10" rx="5" fill="#663399"><animate attributeName="width" values="0;4.0" begin="0.8999999999999999s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
-<text x="576" y="344" text-anchor="end" class="u">updated 2026-12-11</text>
+<text x="576" y="344" text-anchor="end" class="u">updated 2026-12-12</text>
 </svg>
